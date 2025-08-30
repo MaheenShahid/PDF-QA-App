@@ -1,0 +1,15 @@
+# Python virtual env
+venv/
+backend/venv/
+frontend/venv/
+
+# Node.js modules
+node_modules/
+frontend/node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build files
+frontend/build/

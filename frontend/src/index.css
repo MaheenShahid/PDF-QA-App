@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  font-family: "Poppins", "Roboto", sans-serif;
+  background-color: #395a8b;
+}
+
+* {
+  transition: all 0.3s ease-in-out;
+}
+

@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+transformers
+torch
+sentence-transformers
+PyPDF2
+pdfplumber
+camelot-py
+pdf2image
+pytesseract
